@@ -6,7 +6,7 @@ Real estate internships and analyst roles for students and new grads: acquisitio
 
 **2 newer ones are open to members now.** They were posted in the last 3 days, and their employers are hidden here until the date shown. [See the newest titles](#new-in-the-last-3-days-2) or [the matching page on BellAveGo](https://www.bellavego.com/real-estate/internships?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
-**181 open postings from 62 employers on our board** (125 different jobs; some are posted once per office) · updated December 27, 2026, once a day · [search and filter them](https://www.bellavego.com/real-estate/internships?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.search)
+**181 open postings from 62 employers on our board** (125 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/real-estate/internships?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.search)
 
 **Employers with the most open roles:** JLL (16), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (5), Colliers (5). 112 postings state pay and 30 state a closing date.
 
