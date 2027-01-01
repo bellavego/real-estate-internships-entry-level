@@ -25,15 +25,9 @@ Jump to: [Summer 2027 internships (81)](#summer-2027-internships-81) · [Summer 
 
 **Closest lists:** [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs)
 
-**[Which cities have entry-level commercial real estate analyst jobs?](https://www.bellavego.com/answers/entry-level-real-estate-analyst-jobs-by-city?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.answer)** As of December 31, 2026, BellAveGo lists 50 entry-level real estate analyst jobs at 36 employers, in 35 cities.
-
-**195 open postings from 67 employers on our board** (137 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** JLL (16), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (5), Colliers (5). 120 postings state pay and 32 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-internships-entry-level/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[Which cities have entry-level commercial real estate analyst jobs?](https://www.bellavego.com/answers/entry-level-real-estate-analyst-jobs-by-city?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.answer)** As of December 31, 2026, BellAveGo lists 50 entry-level real estate analyst jobs at 36 employers, in 35 cities.
 
 ## More closing dates
 
@@ -215,6 +209,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 2028 Real Estate ICS Summer Analyst | New York, NY | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked) · [See it free](https://www.bellavego.com/sign-up?role=d0d0d40&utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked-trial) |
 | 2028 Real Estate Core+ Summer Analyst | New York, NY | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked) · [See it free](https://www.bellavego.com/sign-up?role=23f5de6&utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked-trial) |
 | Commercial Real Estate Analyst | New York, NY | 1+ yr | [Opens Jan 2](https://www.bellavego.com/real-estate/entry-level?utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked) · [See it free](https://www.bellavego.com/sign-up?role=e4b3a36&utm_source=github&utm_medium=list&utm_campaign=real-estate-internships-entry-level&utm_content=real-estate-internships-entry-level.locked-trial) |
+
+## This list in numbers
+
+**195 open postings from 67 employers on our board** (137 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** JLL (16), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (5), Colliers (5). 120 postings state pay and 32 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-internships-entry-level/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
